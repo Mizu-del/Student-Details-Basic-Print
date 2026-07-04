@@ -1,0 +1,16 @@
+#include <stdio.h>
+
+int main() {
+  // Write studentID here
+  int studentID = 0010;
+  // Write score here
+  float score = 90.00;
+  // Write grade here
+  char grade = 'A';
+  // Print studentID
+  printf("Student's ID is: %i\n Student's Score is: %f\n Student's Grade is: %c", studentID, score, grade);
+  // Print score
+  // Print grade
+
+  return 0;
+}
