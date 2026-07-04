@@ -8,7 +8,7 @@ int main() {
   // Write grade here
   char grade = 'A';
   // Print studentID
-  printf("Student's ID is: %i\n Student's Score is: %f\n Student's Grade is: %c", studentID, score, grade);
+  printf("Student's ID is: %i\nStudent's Score is: %f\nStudent's Grade is: %c", studentID, score, grade);
   // Print score
   // Print grade
 
